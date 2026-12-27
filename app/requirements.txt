@@ -1,0 +1,8 @@
+# Only what the deployed web app needs. Streamlit Cloud reads this file first because it sits
+# next to streamlit_app.py. The extra index provides the small CPU build of PyTorch.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+streamlit==1.69.0
+pandas>=3.0,<4
+numpy>=2,<3
+plotly>=7,<8

@@ -1,0 +1,24 @@
+:root { --ink:#EEF4F2; --soft:#AFC3C8; --accent:#FFC845; --panel:#16262E; --rule:#2B414C; }
+.block-container { max-width: 1240px; padding-top: 4.5rem; padding-bottom: 3rem; }
+h1 { letter-spacing: -.01em !important; line-height: 1.1 !important; text-wrap: balance; }
+h2, h3 { letter-spacing: 0 !important; text-wrap: balance; }
+[data-testid="stMarkdownContainer"] p, [data-testid="stMarkdownContainer"] li { max-width: 72ch; }
+:focus-visible, [data-testid="stTopNavLink"]:focus-visible { outline: 3px solid var(--ink) !important; outline-offset: 2px; }
+/* The real checkbox input is invisible, so the ring goes on the box people see. */
+[data-testid="stCheckbox"] label:has(input:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+/* An empty box needs a visible edge, and the tick needs to be dark on yellow. */
+[data-testid="stCheckbox"] label > span + div { border: 2px solid var(--soft) !important; }
+[data-testid="stCheckbox"] label[data-selected] > span + div { border-color: var(--accent) !important; }
+[data-testid="stCheckbox"] polyline { stroke: #0E1A20 !important; }
+/* Streamlit fades captions to 60%, which is under the 4.5:1 contrast minimum. */
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: var(--soft) !important; opacity: 1 !important; }
+
+/* ---- results: 100 fields as squares ---- */
+.duel { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; margin: 4px 0 20px; }
+.duel h3 { font: 700 1.15rem/1.2 Bricolage, sans-serif; margin: 0; }
+.duel b { display: block; font: 700 3.4rem/1 Bricolage, sans-serif; margin: 6px 0 12px; font-variant-numeric: tabular-nums; }
+.duel .squares { display: grid; grid-template-columns: repeat(20, 1fr); gap: 3px; }
+.duel .squares i { aspect-ratio: 1; border-radius: 3px; background: #22343D; } .duel .squares i.ok { background: var(--c); }
+
+.foot { border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px; color: var(--soft); }
+.foot a { color: var(--accent); }
