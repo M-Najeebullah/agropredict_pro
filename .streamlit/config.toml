@@ -1,0 +1,31 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#FFC845"
+backgroundColor = "#0E1A20"
+secondaryBackgroundColor = "#16262E"
+textColor = "#EEF4F2"
+linkColor = "#FFC845"
+borderColor = "#2B414C"
+baseRadius = "10px"
+font = "Atkinson"
+headingFont = "Bricolage"
+headingFontWeights = [700, 700, 650, 650, 600, 600]
+
+[[theme.fontFaces]]
+family = "Atkinson"
+url = "app/static/fonts/atkinson.woff2"
+weight = "200 800"
+
+[[theme.fontFaces]]
+family = "Bricolage"
+url = "app/static/fonts/bricolage.woff2"
+weight = "200 800"
