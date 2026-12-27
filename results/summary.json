@@ -1,0 +1,76 @@
+{
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "params": {
+    "n_layers": 1,
+    "width": 256,
+    "n_bins": 32,
+    "dropout": 0.06176633853515508,
+    "hide_rate": 0.5021100061278685,
+    "lr": 0.008637013067186663,
+    "weight_decay": 4.7679687978363384e-06,
+    "batch_size": 64
+  },
+  "temperature": 0.9800000190734863,
+  "calibration_error": 0.010625789602371757,
+  "best_trial": 28,
+  "cv_score": 0.9637926138871634,
+  "n_trials": 40,
+  "baselines_cv": [
+    {
+      "key": "naive-bayes-fill-median",
+      "model": "Naive Bayes, gaps filled with the median",
+      "cv_score": 0.7574690085236971
+    },
+    {
+      "key": "naive-bayes-skip-missing",
+      "model": "Naive Bayes that skips missing values",
+      "cv_score": 0.961830036793984
+    }
+  ],
+  "test_accuracy": 0.990909090909091,
+  "test_f1": 0.9909062482233214,
+  "test_wrong": 4,
+  "n_train": 1760,
+  "n_test": 440,
+  "n_weights": 65558,
+  "epochs": 80,
+  "param_importance": {
+    "hide_rate": 0.3084662732449015,
+    "weight_decay": 0.30697956456797504,
+    "n_layers": 0.24334804919315575,
+    "lr": 0.05988722759308306,
+    "dropout": 0.05821069687868841,
+    "width": 0.009538829363263703,
+    "n_bins": 0.009362571294118605,
+    "batch_size": 0.00420678786481387
+  },
+  "run_id": "7c77926f84204609acf9b4d7778334dc",
+  "versions": {
+    "torch": "2.16.0+cu132",
+    "mlflow": "3.19.0",
+    "optuna": "5.1.0"
+  }
+}
