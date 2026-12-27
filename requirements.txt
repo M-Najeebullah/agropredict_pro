@@ -1,0 +1,12 @@
+# Everything: training, MLflow, the web app and the tests. Python 3.12 or newer.
+# On Linux add  --extra-index-url https://download.pytorch.org/whl/cpu  to avoid several GB of GPU files.
+torch==2.16.0
+mlflow==3.19.0
+optuna==5.1.0
+streamlit==1.69.0
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+plotly==7.3.0
+matplotlib==3.11.2
+pytest==9.2.0
